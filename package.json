@@ -1,0 +1,64 @@
+{
+  "name": "ihateregex",
+  "version": "1.0.0",
+  "description": "a regex cheatsheet",
+  "author": "Geon George",
+  "private": true,
+  "scripts": {
+    "dev": "cross-env HOST=0.0.0.0 nuxt",
+    "build": "nuxt build",
+    "start:dev": "cross-env NODE_ENV=production site_type=staging port=3700 nuxt start",
+    "start": "cross-env NODE_ENV=production nuxt start",
+    "generate:dev": "nuxt generate",
+    "generate": "cross-env NODE_ENV=production nuxt generate",
+    "lint": "eslint --ext .js,.vue .",
+    "lint:fix": "eslint --fix --ext .js,.vue .",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged"
+    }
+  },
+  "lint-staged": {
+    "*{.js,.vue}": "eslint --fix"
+  },
+  "dependencies": {
+    "@nuxtjs/axios": "^5.9.5",
+    "@nuxtjs/markdownit": "^1.2.7",
+    "@nuxtjs/robots": "^2.4.2",
+    "@nuxtjs/sitemap": "^2.0.1",
+    "@nuxtjs/toast": "^3.3.0",
+    "autosize": "^4.0.2",
+    "nuxt": "^2.14.1",
+    "regex-colorize": "^0.0.3",
+    "vue-awesome": "^3.5.4",
+    "vue-fuse": "^2.1.0",
+    "vue-text-highlight": "^2.0.8"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.12.17",
+    "@nuxtjs/color-mode": "^1.0.3",
+    "@nuxtjs/google-analytics": "^2.2.2",
+    "@nuxtjs/tailwindcss": "^3.0.0",
+    "@vue/test-utils": "^1.3.0",
+    "babel-eslint": "^10.0.3",
+    "babel-jest": "^26.6.3",
+    "cross-env": "^7.0.0",
+    "eslint": "^6.8.0",
+    "eslint-config-prettier": "^6.10.0",
+    "eslint-loader": "^3.0.3",
+    "eslint-plugin-vue": "^6.1.2",
+    "husky": "^4.2.1",
+    "jest": "^26.6.3",
+    "lint-staged": "^10.0.7",
+    "nodemon": "^1.18.9",
+    "prettier": "^1.19.1",
+    "sass": "^1.32.13",
+    "sass-loader": "^9.0.3",
+    "tailwindcss-dark-mode": "^1.1.6",
+    "vue-jest": "^3.0.7"
+  }
+}
